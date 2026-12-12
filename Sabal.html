@@ -3,6 +3,7 @@
 <html>
 <head>
     <title>About Me</title>
+     <link rel="stylesheet" href="sabal.css">
     
 </head>
 
@@ -11,10 +12,13 @@
 
     
     <h1>About Myself</h1>
-
-    
+    <p>Name: Jerome A. Sabal</p>
+    <p>Student ID: 2026306782</p>
+    <p>Course: BS Information Technology</p>
+    <p>Section: BSIT 1B</p>
+</section>
     <p>
-        Hello! My name is Jerome A. Sabal, I am 18 years old, from Sinampongan Aloran Misamis Occidental. I am a first year BSIT students at USTP.  
+        Hello! My name is Jerome A. Sabal, and I am 18 years old. I am from Sinampongan, Aloran, Misamis Occidental. I am currently a first-year Bachelor of Science in Information Technology (BSIT) student at the University of Science and Technology of Southern Philippines (USTP), Oroquieta Campus.
     </p>
 
     <p>
@@ -22,10 +26,72 @@
         interests, and trying new activities. I always do my best to
         achieve my goals and become a better person.
     </p>
+    <img src="f96227d3-c1d7-4906-af10-4ae261604c17.jpg" alt="alternatetext" width="500">
 
- <img src="https://scontent.fmnl8-2.fna.fbcdn.net/v/t39.30808-6/932671991_122130271167419980_8365043795876658578_n.jpg?stp=cp6_dst-jpg_tt6&cstp=mx1536x2048&ctp=s1536x2048&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=wjjGCR8zpf0Q7kNvwFM9XUJ&_nc_oc=AdqKY8GjHqz0IHYshTeBLMd9sAhU6nXf_f2IAsIjeESx4sUiCKgD0ATt_wsAwleFcno&_nc_zt=23&_nc_ht=scontent.fmnl8-2.fna&_nc_gid=zYnpL0D4fUSMRRUWLY4uJQ&_nc_ss=7b389&oh=00_AQXk8xKjEqAQbMNY-R1EQB5JmVniaUuOyCNmUeP0KTTD5A&oe=6B158A30" alt="alternatetext" width="500">
+<h2>Assigned Situation Problem</h2>
+<p>A librarian records the number of books borrowed by 10 students. Create a program that analyzes the numbers and counts how many students borrowed 5 books or more.</p>
+
+
+<code> 
+    
+    #include <stdio.h>
+    int main() {
+    int books[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    printf("LIBRARIAN BOOK BORROWING RECORD\n");
+ 
+    for (int i = 0; i < 10; i++) {
+        printf("Enter number of books borrowed by student %d: ", i + 1);
+        scanf("%d", &books[i]);
+    }
+ 
+    highest = books[0];
+    lowest = books[0];
+
+    for (int i = 0; i < 10; i++) {
+        total = total + books[i];
+
+        if (books[i] > highest) {
+            highest = books[i];
+        } else if (books[i] < lowest) {
+            lowest = books[i];
+        }
+
+        if (books[i] >= 5) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+ 
+    average = total / 10.0;
+
+    printf("========BOOK BORROWING RESULTS========\n");
+
+    printf("Number of books borrowed:\n");
+    for (int i = 0; i < 10; i++) {
+        printf("Student %d: %d books\n", i + 1, books[i]);
+    }
+
+    printf("Total books borrowed: %d\n", total);
+    printf("Average books borrowed: %.2f\n", average);
+    printf("Highest number of books: %d\n", highest);
+    printf("Lowest number of books: %d\n", lowest);
+    printf("Students who borrowed 5 books or more: %d\n", count);
+
+    return 0;
+}
+</code>
+<h2>Program Output</h2>
+
+    <img src="aa662c44-ddbb-4ae6-8a61-74a7a8207cd6.jpg" alt="actual book borrowed results" width="500">
+<h1> THANK YOU!</h1>
 </body>
-</html>
-
+</html> 
+<style
 
  

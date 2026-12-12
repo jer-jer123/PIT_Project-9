@@ -1,0 +1,175 @@
+
+
+/* ===== GENERAL DESIGN ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071525;
+    color: #e4eff8;
+    line-height: 1.8;
+    padding: 40px 8%;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* BACKGROUND GLOW */
+body::before {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: #0878c9;
+    filter: blur(170px);
+    opacity: 0.20;
+    top: -100px;
+    left: -100px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    background: #ff8c42;
+    filter: blur(170px);
+    opacity: 0.13;
+    bottom: -100px;
+    right: -100px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ===== MAIN HEADING ===== */
+h1 {
+    font-size: 45px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 35px;
+    background: linear-gradient(90deg, #ffffff, #58c7ff, #ffad66);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* ===== PERSONAL INFORMATION ===== */
+body > p:nth-of-type(-n+4) {
+    background: rgba(255,255,255,0.055);
+    padding: 12px 20px;
+    margin: 10px auto;
+    max-width: 750px;
+    border-left: 4px solid #38a5d6;
+    border-radius: 8px;
+    color: #d9e8f5;
+    transition: 0.3s;
+}
+
+body > p:nth-of-type(-n+4):hover {
+    background: rgba(8,120,201,0.15);
+    border-left-color: #ffad66;
+    transform: translateX(5px);
+}
+
+/* ===== ABOUT ME PARAGRAPHS ===== */
+body > p:nth-of-type(n+5) {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 22px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: 14px;
+    color: #d9e8f5;
+    text-align: justify;
+    line-height: 2;
+}
+
+/* ===== PROFILE IMAGE ===== */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 35px auto;
+    border-radius: 18px;
+    border: 3px solid #168ed0;
+    box-shadow: 0 10px 35px rgba(0,119,255,0.25);
+    transition: 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 40px rgba(0,153,255,0.35);
+}
+
+/* ===== ASSIGNED SITUATION ===== */
+h2 {
+    color: #ffad66;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-top: 55px;
+    margin-bottom: 15px;
+    border-left: 5px solid #38a5d6;
+    padding-left: 15px;
+}
+
+h2 + p {
+    background: rgba(8,120,201,0.12);
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.10);
+    color: #d9e8f5;
+    margin-bottom: 30px;
+}
+
+/* ===== C PROGRAM CODE ===== */
+code {
+    display: block;
+    background: #0b1b2b;
+    color: #8ee6ff;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #17608c;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.7;
+    white-space: pre;
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px 5%;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    body > p {
+        font-size: 14px;
+    }
+
+    code {
+        font-size: 12px;
+        padding: 15px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
