@@ -1,6 +1,3 @@
-
-
-/* ===== GENERAL DESIGN ===== */
 * {
     margin: 0;
     padding: 0;
@@ -17,7 +14,7 @@ body {
     position: relative;
 }
 
-/* BACKGROUND GLOW */
+ 
 body::before {
     content: "";
     position: fixed;
@@ -46,7 +43,7 @@ body::after {
     pointer-events: none;
 }
 
-/* ===== MAIN HEADING ===== */
+ 
 h1 {
     font-size: 45px;
     font-weight: 800;
@@ -59,8 +56,7 @@ h1 {
     -webkit-background-clip: text;
     color: transparent;
 }
-
-/* ===== PERSONAL INFORMATION ===== */
+ 
 body > p:nth-of-type(-n+4) {
     background: rgba(255,255,255,0.055);
     padding: 12px 20px;
@@ -78,7 +74,7 @@ body > p:nth-of-type(-n+4):hover {
     transform: translateX(5px);
 }
 
-/* ===== ABOUT ME PARAGRAPHS ===== */
+ 
 body > p:nth-of-type(n+5) {
     max-width: 850px;
     margin: 25px auto;
@@ -91,7 +87,7 @@ body > p:nth-of-type(n+5) {
     line-height: 2;
 }
 
-/* ===== PROFILE IMAGE ===== */
+ 
 img {
     display: block;
     max-width: 100%;
@@ -108,7 +104,7 @@ img:hover {
     box-shadow: 0 15px 40px rgba(0,153,255,0.35);
 }
 
-/* ===== ASSIGNED SITUATION ===== */
+ 
 h2 {
     color: #ffad66;
     font-size: 28px;
@@ -118,7 +114,7 @@ h2 {
     border-left: 5px solid #38a5d6;
     padding-left: 15px;
 }
-
+ 
 h2 + p {
     background: rgba(8,120,201,0.12);
     padding: 22px;
@@ -128,7 +124,7 @@ h2 + p {
     margin-bottom: 30px;
 }
 
-/* ===== C PROGRAM CODE ===== */
+ 
 code {
     display: block;
     background: #0b1b2b;
@@ -145,7 +141,32 @@ code {
     margin: 25px 0;
 }
 
-/* ===== RESPONSIVE DESIGN ===== */
+ 
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: 35px auto;
+    padding: 14px 35px;
+    background: linear-gradient(135deg, #0878c9, #168ed0);
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 30px;
+    border: 2px solid #38a5d6;
+    box-shadow: 0 5px 20px rgba(0,119,255,0.25);
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: linear-gradient(135deg, #ff8c42, #ffad66);
+    color: #071525;
+    border-color: #ffad66;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255,140,66,0.35);
+}
+ 
 @media (max-width: 700px) {
 
     body {
@@ -171,5 +192,10 @@ code {
 
     img {
         width: 100%;
+    }
+
+    .back-button {
+        font-size: 14px;
+        padding: 12px 28px;
     }
 }

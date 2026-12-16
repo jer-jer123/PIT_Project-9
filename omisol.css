@@ -1,0 +1,91 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #66334d;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    background-color: #e75480;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #c2185b;
+    background-color: #ffc1d6;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 25px auto 15px;
+    max-width: 1000px;
+}
+
+p {
+    background-color: white;
+    padding: 12px;
+    margin: 12px auto;
+    max-width: 1000px;
+    border-left: 4px solid #e75480;
+    border-radius: 6px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border: 4px solid #ffb6c1;
+    border-radius: 12px;
+}
+
+pre {
+    background-color: #3d2633;
+    color: #ffe4ec;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: 15px auto;
+    overflow-x: auto;
+}
+
+pre code {
+    font-family: Consolas, monospace;
+}
+
+hr {
+    border: 1px solid #e75480;
+    margin: 25px auto;
+    max-width: 1000px;
+}
+
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 10px 25px;
+    background-color: #e75480;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.back-button:hover {
+    background-color: #c2185b;
+}
+
+h1:last-of-type {
+    background-color: transparent;
+    color: #e75480;
+}

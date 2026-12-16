@@ -2,31 +2,102 @@
 <html>
 <head>
     <title>About Me</title>
+     <link rel="stylesheet" href="omisol.css">
     
 </head>
 
 <body>
 
-
-    
     <h1>About Myself</h1>
+    <p>Name: Jackylou G. Omisol</p>
+    <p>Student ID: 2026306793</p>
+    <p>Course: Bachelor of Science in Information Technology</p>
+    <p>Section: BSIT 1B</p>
+</section>
+    <p>
+        Hello! My name is Jackylou G. Omisol, and I am 19 years old. I am from Zamora, Aloran, Misamis Occidental. I am currently a first-year Bachelor of Science in Information Technology (BSIT) student at the University of Science and Technology of Southern Philippines (USTP), Oroquieta Campus.
+    </p>
 
-     
- <img src="958280027_1517869308078640_4979783548389407418_n.jpg" alt="alternatetext" width="500">
+    <p>
+         I love to draw and experience new things. I study hard to achieve my goals to help and spoil my parents someday.
+    </p>
+    <img src="958280027_1517869308078640_4979783548389407418_n.jpg" alt="alternatetext" width="500">
 
-    <ul>
-        <li>Name:Jackylou G. Omisol</li>
-        <li>Age: 19 years old</li>
-        <li>Course: Bachelor of Science in Information Technology </li>
-    </ul>   
+<h2>Assigned Situation Problem</h2>
+<p>A farmer records the harvest quantities from 10 plots. Create a program that analyzes the quantities and counts how many plots produced 100 kilograms or above.</p>
+
+<h2>C Source Code</h2>
+<pre><code>
     
-    <p>
-        Hello! My name is Jackylou G. Omisol, I am 19 years old, from Zamora Aloran Misamis Occidental. I am a first year BSIT students at USTP.  
-    </p>
+    #include &lt;stdio.h&gt;
 
-    <p>
-        I love to draw and experience new things. I study hard to achieve my goals to help and spoil my parents someday.
-    </p>
+int main() {
+    int harvest[10];
+    int total = 0, highest, lowest, count = 0;
+    float average;
 
+    printf("=================================\n");
+    printf("     FARMER'S HARVEST ANALYZER\n");
+    printf("=================================\n");
+
+    printf("\nEnter the harvest of 10 plots:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("Plot %d: ", i + 1);
+        scanf("%d", &harvest[i]);
+
+        total += harvest[i];
+
+        if (i == 0) {
+            highest = harvest[i];
+            lowest = harvest[i];
+        } else {
+            if (harvest[i] > highest)
+                highest = harvest[i];
+
+            if (harvest[i] < lowest)
+                lowest = harvest[i];
+        }
+
+        if (harvest[i] >= 100)
+            count++;
+        else
+            count = count;
+    }
+
+    average = total / 10.0;
+
+    printf("\n=================================\n");
+    printf("         PROGRAM RESULTS\n");
+    printf("=================================\n");
+
+    printf("\nEntered Harvest:\n");
+
+    for (int i = 0; i < 10; i++) {
+        printf("%d ", harvest[i]);
+    }
+
+    printf("\n\nTotal Harvest: %d kg", total);
+    printf("\nAverage Harvest: %.2f kg", average);
+    printf("\nHighest Harvest: %d kg", highest);
+    printf("\nLowest Harvest: %d kg", lowest);
+    printf("\nPlots with 100 kg or above: %d\n", count);
+
+    return 0;
+}
+
+</code></pre>
+<h2>Program Output</h2>
+
+    <img src="Screenshot 2026-12-15 161817.png" alt="actual book borrowed results" width="500">
+    <hr>
+        <a href="group members.html" class="back-button">
+            Back to Group 9
+        </a>
+    <h1> THANK YOU!</h1>
+     
+    
 </body>
-</html>
+</html> 
+
+ 
